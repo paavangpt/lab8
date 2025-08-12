@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Setup project",
+    "description": "Initialize the Taskflow app and set up the backend.",
+    "status": "todo"
+  },
+  {
+    "title": "Design Kanban Board",
+    "description": "Create columns for Todo, In Progress, and Done.",
+    "status": "in-progress"
+  },
+  {
+    "title": "Implement Task API",
+    "description": "Develop endpoints to manage tasks.",
+    "status": "done"
+  },
+  {
+    "title": "Surya",
+    "description": "askdflj",
+    "status": "todo"
+  },
+  {
+    "title": "sdfjakdsljf",
+    "description": "ewfkjskdljf",
+    "status": "in-progress"
+  },
+  {
+    "title": "sdfsdf",
+    "description": "sdfsdf",
+    "status": "todo"
+  },
+  {
+    "title": "sdfsdf",
+    "description": "sdfsdf",
+    "status": "todo"
+  },
+  {
+    "title": "sdfsdf",
+    "description": "sdfsdf",
+    "status": "todo"
+  },
+  {
+    "title": "sdfsdf",
+    "description": "sdfsdf",
+    "status": "todo"
+  }
+]
